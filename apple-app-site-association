@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "MNDFRB9QZQ.com.InfiniteIntelligent.HandwritingSimulator
+
+",  // 例：P3478P86F7.com.xxx.handwrite
+        "paths": ["/app/*", "*"]  // 必须带通配符，适配微信跳转
+      }
+    ]
+  }
+}
